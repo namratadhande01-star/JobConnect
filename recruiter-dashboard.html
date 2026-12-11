@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Recruiter Dashboard - JobConnect</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/recruiter.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar">
+
+            <h2 class="logo">JobConnect Recruiter</h2>
+
+            <button id="logoutBtn" class="btn primary-btn">
+                Logout
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main class="recruiter-container">
+
+        <h1>Recruiter Dashboard</h1>
+
+        <p>Manage and track job applications.</p>
+
+
+        <!-- STATISTICS -->
+
+        <div class="recruiter-stats">
+
+            <div class="stat-card">
+                <h2 id="recruiterTotal">0</h2>
+                <p>Total Applications</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="recruiterPending">0</h2>
+                <p>Pending</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="recruiterAccepted">0</h2>
+                <p>Accepted</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="recruiterRejected">0</h2>
+                <p>Rejected</p>
+            </div>
+
+        </div>
+
+
+        <!-- APPLICATIONS -->
+
+        <h2 class="section-heading">
+            All Job Applications
+        </h2>
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Applicant</th>
+                        <th>Job Title</th>
+                        <th>Email</th>
+                        <th>Qualification</th>
+                        <th>Resume</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="recruiterApplications">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p id="dashboardMessage"></p>
+
+    </main>
+
+
+    <script src="js/recruiter.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Details - JobConnect</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">JobConnect</h2>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jobs.html">Find Jobs</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="applications.html">Applications</a></li>
+            <li><a href="saved-jobs.html">Saved Jobs</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+
+        <div class="nav-buttons" id="navButtons">
+            <a href="login.html" class="btn login-btn">Login</a>
+            <a href="register.html" class="btn primary-btn">Register</a>
+        </div>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <div id="jobDetails" class="job-details-card">
+        <p>Loading job details...</p>
+    </div>
+
+    <section class="application-section" id="applicationSection">
+
+        <h2>Apply for this Job</h2>
+
+        <form id="applicationForm">
+
+            <label>Full Name</label>
+            <input type="text" id="applicantName" required>
+
+            <label>Email Address</label>
+            <input type="email" id="applicantEmail" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="applicantPhone"
+                   pattern="[0-9]{10}" required>
+
+            <label>Qualification</label>
+            <input type="text" id="qualification"
+                   placeholder="Enter your qualification" required>
+
+            <label>Upload Resume (PDF)</label>
+            <input type="file" id="resume"
+                   accept=".pdf,application/pdf" required>
+
+            <label>Cover Letter</label>
+            <textarea id="coverLetter"
+                      placeholder="Tell us why you are suitable for this job"
+                      rows="5" required></textarea>
+
+            <button type="submit" class="btn primary-btn full-btn">
+                Submit Application
+            </button>
+
+            <p id="applicationMessage"></p>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 JobConnect. All Rights Reserved.</p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/applications.js"></script>
+
+</body>
+</html>

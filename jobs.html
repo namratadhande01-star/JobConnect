@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Jobs - JobConnect</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">JobConnect</h2>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jobs.html">Find Jobs</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="applications.html">Applications</a></li>
+            <li><a href="saved-jobs.html">Saved Jobs</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+
+        <div class="nav-buttons" id="navButtons">
+            <a href="login.html" class="btn login-btn">Login</a>
+            <a href="register.html" class="btn primary-btn">Register</a>
+        </div>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <h1>Find Your Dream Job</h1>
+    <p>Explore opportunities and start your career journey.</p>
+
+    <!-- Search -->
+    <div class="search-box">
+        <input type="text" id="searchInput"
+               placeholder="Search job title or company">
+
+        <select id="locationFilter">
+            <option value="">All Locations</option>
+            <option value="Pune">Pune</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Bangalore">Bangalore</option>
+            <option value="Delhi">Delhi</option>
+        </select>
+
+        <select id="categoryFilter">
+            <option value="">All Categories</option>
+            <option value="IT">IT</option>
+            <option value="Design">Design</option>
+            <option value="Data">Data</option>
+            <option value="Marketing">Marketing</option>
+        </select>
+
+        <button class="btn primary-btn" id="searchBtn">
+            Search
+        </button>
+    </div>
+
+    <!-- Job Results -->
+    <h2 class="section-heading">Available Jobs</h2>
+
+    <div id="jobContainer" class="job-container"></div>
+
+</main>
+
+<footer>
+    <p>© 2026 JobConnect. All Rights Reserved.</p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/jobs.js"></script>
+
+</body>
+</html>
